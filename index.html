@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 6 - JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="main">
+        <h1>JavaScript Basics Assignment</h1>
+        
+        <section class="sect">
+            <h2>Part 1: Intro (T0 & T1)</h2>
+            <p>Check the Console (F12) for output.</p>
+        </section>
+
+        <section class="sect">
+            <h2>Part 2: DOM (T2, T3, T4)</h2>
+            
+            <div class="group">
+                <h3>Task 2: Content</h3>
+                <p id="content" class="text">Original content.</p>
+                <button id="contentbtn" class="btn">Change Text</button>
+            </div>
+
+            <div class="group">
+                <h3>Task 3: Styles</h3>
+                <div id="stylebox" class="box">
+                    Style Block
+                </div>
+                <button id="colorbtn" class="btn">Color</button>
+                <button id="sizebtn" class="btn">Size</button>
+            </div>
+
+            <div class="group">
+                <h3>Task 4: Elements</h3>
+                <ul id="list" class="list">
+                    <li>Item 1</li>
+                    <li>Item 2</li>
+                </ul>
+                <button id="addbtn" class="btn">Add Item</button>
+                <button id="removebtn" class="btn">Remove Last</button>
+            </div>
+        </section>
+        
+        <section class="sect">
+            <h2>Part 3: Events (T5, T6, T7)</h2>
+
+            <div class="group">
+                <h3>Task 5: Mouse</h3>
+                <div id="mousebox" class="mouse">
+                    Hover Me
+                </div>
+            </div>
+
+            <div class="group">
+                <h3>Task 6: Keyboard</h3>
+                <input type="text" id="keyin" placeholder="Type here..." class="input">
+                <p>Value: <span id="display"></span></p>
+            </div>
+
+            <div class="group">
+                <h3>Task 7: Calc</h3>
+                <input type="number" id="num1" placeholder="Num 1" class="input tiny">
+                <select id="op" class="input tiny">
+                    <option value="add">+</option>
+                    <option value="subtract">-</option>
+                    <option value="multiply">*</option>
+                    <option value="divide">/</option>
+                </select>
+                <input type="number" id="num2" placeholder="Num 2" class="input tiny">
+                <button id="calcbtn" class="btn">Calc</button>
+                <p>Result: <span id="result"></span></p>
+            </div>
+        </section>
+        
+        <section class="sect wide">
+            <h2>Part 4: To-Do List (T8)</h2>
+            <div class="todo">
+                <div class="add">
+                    <h3>Add Task</h3>
+                    <input type="text" id="taskin" placeholder="Task description" class="input full">
+                    <button id="taskbtn" class="btn mainbtn">Add</button>
+                </div>
+                
+                <div class="view">
+                    <h3>To-Do</h3>
+                    <ul id="todolist" class="list">
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
